@@ -1,9 +1,9 @@
-public class Entry<V> {
+public class Entry {
 
   final String key;
-  V value;
+  String value;
 
-  Entry(String key, V value) {
+  Entry(String key, String value) {
     this.key = key;
     this.value = value;
   }
